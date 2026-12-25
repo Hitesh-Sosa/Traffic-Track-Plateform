@@ -1,0 +1,39 @@
+﻿name: Legal Review Request
+description: Request legal validation of a TrafTrack feature or workflow.
+title: "[LEGAL REVIEW] "
+labels: ["legal-review"]
+body:
+  - type: textarea
+    id: feature
+    attributes:
+      label: Feature or workflow
+      description: Explain the functionality requiring legal review.
+    validations:
+      required: true
+  - type: textarea
+    id: jurisdiction
+    attributes:
+      label: Applicable jurisdiction
+      description: Identify the state, city, or traffic authority.
+    validations:
+      required: true
+  - type: textarea
+    id: legal_basis
+    attributes:
+      label: Legal basis
+      description: Provide known Acts, Rules, notifications, or write "Research required."
+    validations:
+      required: true
+  - type: textarea
+    id: citizen_impact
+    attributes:
+      label: Citizen impact
+      description: Explain how this feature may affect citizens.
+    validations:
+      required: true
+  - type: textarea
+    id: questions
+    attributes:
+      label: Questions for legal review
+    validations:
+      required: true

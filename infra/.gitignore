@@ -1,0 +1,53 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Node.js
+node_modules/
+.next/
+out/
+dist/
+coverage/
+
+# Database and local data
+*.sqlite3
+*.db
+uploads/
+local-storage/
+
+# Logs
+*.log
+logs/
+
+# Testing and coverage
+htmlcov/
+.coverage
+test-results/
+playwright-report/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Docker local overrides
+docker-compose.override.yml
